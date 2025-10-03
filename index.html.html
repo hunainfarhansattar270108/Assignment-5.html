@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Sections</title>
+    <style>
+        fieldset {
+            border: 1px solid #4e4eb1;
+            margin: 10px 0;
+            padding: 10px;
+        }
+
+        legend {
+            font-weight: bold;
+            color: #000033;
+        }
+
+        input[type="text"] {
+            display: block;
+            margin: 10px 0;
+            width: 300px;
+        }
+
+        .submit-button {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<form>
+    <fieldset>
+        <legend>The First Section</legend>
+        
+        <fieldset>
+            <legend>The First Subsection</legend>
+            <label>field1
+                <input type="text" name="first-sub-field1">
+            </label>
+        </fieldset>
+        <label>field1
+            <input type="text" name="first-sec-field1">
+        </label>
+    </fieldset>
+
+    <fieldset>
+        <legend>Section II</legend>
+        
+        <fieldset>
+            <legend>Section II-A</legend>
+            <label>field1
+                <input type="text" name="section-ii-a-field1">
+            </label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Section II-B</legend>
+            <label>field1
+                <input type="text" name="section-ii-b-field1">
+            </label>
+        </fieldset>
+    </fieldset>
+
+    <button class="submit-button" type="submit">Go! Go! Go!</button>
+</form>
+
+</body>
+</html>
+<hr>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feedback Form</title>
+    <style>
+        
+    </style>
+</head>
+<body>
+
+<form>
+    <fieldset>
+        <legend>Login details</legend>
+        <div>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name">
+        </div>
+        <div>
+            <label for="email">Email:</label>
+            <input type="text" id="email" name="email">
+        </div>
+        <div>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password">
+        </div>
+    </fieldset>
+
+    <fieldset>
+        <legend>Your feedback</legend>
+        <p>Please check all the emotions that apply to you:</p>
+        <div class="checkbox-group">
+            <div>Angry <input type="checkbox" name="emotion" value="angry"></div>
+            <div>Sad <input type="checkbox" name="emotion" value="sad"></div>
+            <div>Happy <input type="checkbox" name="emotion" value="happy"></div>
+            <div>Ambivalent <input type="checkbox" name="emotion" value="ambivalent"></div>
+        </div>
+
+        <p>How satisfied were you with our service?</p>
+        <div class="radio-group">
+            <div>Very satisfied <input type="radio" name="satisfaction" value="very_satisfied"></div>
+        </div>
+    </fieldset>
+</form>
+
+</body>
+</html>
+<hr>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Example</title>
+    <style>
+        
+    </style>
+</head>
+<body>
+
+<form>
+    <fieldset>
+        <legend>Login</legend>
+        <label>Username*<br>
+            <input type="text" name="username">
+        </label>
+        <label>Password*<br>
+            <input type="password" name="password">
+        </label>
+    </fieldset>
+
+    <fieldset>
+        <legend>Gender*</legend>
+        <label><input type="radio" name="gender" value="male"> Male</label>
+        <label><input type="radio" name="gender" value="female"> Female</label>
+    </fieldset>
+
+    <fieldset>
+        <legend>Programming Skill</legend>
+        <label><input type="checkbox" name="skill" value="java"> Java</label>
+        <label><input type="checkbox" name="skill" value="cpp" checked> C++</label>
+        <label><input type="checkbox" name="skill" value="csharp"> C#</label>
+    </fieldset>
+
+    <fieldset>
+        <legend>Fruit</legend>
+        <label>Choose a fruit:
+            <select name="fruit">
+                <option>Banana</option>
+                <option>Apple</option>
+                <option>Orange</option>
+            </select>
+        </label>
+    </fieldset>
+
+    <textarea placeholder="Enter your comment here"></textarea>
+
+    <div class="buttons">
+        <input type="submit" value="SEND">
+        <input type="reset" value="RESET">
+    </div>
+</form>
+
+</body>
+</html>
+<hr>
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        h2 {
+            text-align: center;
+        }
+        fieldset {
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+        legend {
+            font-weight: bold;
+            color: navy;
+        }
+        label {
+            display: inline-block;
+            width: 150px;
+            margin-bottom: 10px;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="password"] {
+            width: 200px;
+            padding: 5px;
+            margin-bottom: 10px;
+        }
+        input[type="submit"] {
+            padding: 8px 15px;
+            background-color: navy;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover {
+            background-color: darkblue;
+        }
+    </style>
+</head>
+<body>
+    <h1>User Registration Form</h1>
+    
+    <form>
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name"><br>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email"><br>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password"><br>
+
+            <label for="confirm">Confirm Password:</label>
+            <input type="password" id="confirm" name="confirm"><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Address Details</legend>
+            <label for="address1">Address line one:</label>
+            <input type="text" id="address1" name="address1"><br>
+
+            <label for="address2">Address line two:</label>
+            <input type="text" id="address2" name="address2"><br>
+
+            <label for="city">Town / City:</label>
+            <input type="text" id="city" name="city"><br>
+
+            <label for="zip">Zip / Post code:</label>
+            <input type="text" id="zip" name="zip"><br>
+        </fieldset>
+
+        <input type="submit" value="Sign Up">
+    </form>
+</body>
+</html>
+<hr>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <style>
+    body {
+            font-family: Arial, sans-serif;
+        }
+        h2 {
+            text-align: center;
+        }
+        form {
+            width: 600px;
+            margin: 0 auto;
+            border: 2px solid #000;
+            padding: 20px;
+        }
+        label {
+            display: inline-block;
+            width: 150px;
+            margin-bottom: 10px;
+            vertical-align: top;
+        }
+        input[type="text"],
+        input[type="email"] {
+            width: 250px;
+            padding: 5px;
+            margin-bottom: 10px;
+        }
+        select {
+            padding: 5px;
+        }
+        input[type="checkbox"] {
+            margin-right: 5px;
+        }
+        input[type="submit"] {
+            padding: 8px 15px;
+            background-color: navy;
+            color: white;
+            border: none;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+        input[type="submit"]:hover {
+            background-color: darkblue;
+        }
+        .note {
+            text-align: center;
+            font-size: 14px;
+            margin-bottom: 20px;    
+        }
+    </style>
+</head>
+<body>
+    
+    <h2>Registration Form</h2>
+    <div class="note">
+        Of course, all submitted information is kept in the strictest confidence.<br>
+        You always retain control of your information with D.W. Simpson & Co.<br>
+        <strong>Our services are always at no cost to you.</strong>
+    </div>
+
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br>
+
+        <label for="address">Address:</label>
+        <input type="text" id="address" name="address"><br>
+
+        <label for="city">City:</label>
+        <input type="text" id="city" name="city">
+        <label for="state">State/Province:</label>
+        <input type="text" id="state" name="state"><br>
+
+        <label for="zip">Zip Code:</label>
+        <input type="text" id="zip" name="zip"><br>
+
+        <label for="country">Country:</label>
+        <input type="text" id="country" name="country"><br>
+
+        <label for="phoneh">Phone (H):</label>
+        <input type="text" id="phoneh" name="phoneh">
+        <label for="fax">Fax:</label>
+        <input type="text" id="fax" name="fax"><br>
+
+        <label for="phonew">Phone (W):</label>
+        <input type="text" id="phonew" name="phonew"> (if able to speak freely)<br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br>
+
+        <label for="company">Company Name:</label>
+        <input type="text" id="company" name="company"> (optional)<br>
+
+        <label for="region">Desired Region:</label>
+        <select id="region" name="region">
+            <option>Other</option>
+            <option>North America</option>
+            <option>Europe</option>
+            <option>Asia</option>
+            <option>Africa</option>
+        </select>
+        <label for="other">Other:</label>
+        <input type="text" id="other" name="other"><br>
+
+        <label>Professional designations earned:</label><br>
+        <input type="checkbox">College Student
+        <input type="checkbox">Actuarial Student
+        <input type="checkbox">ACAS
+        <input type="checkbox">FCAS
+        <input type="checkbox">ASA
+        <input type="checkbox">FSA
+        <input type="checkbox">EA
+        <input type="checkbox">CFA
+        <input type="checkbox">MBA
+        <input type="checkbox">MAAA
+        <input type="checkbox">FIA
+        <input type="checkbox">FCIA
+        <input type="checkbox">FIAA
+        <input type="checkbox">Financial Engineer
+        <input type="checkbox">M.S.
+        <input type="checkbox">Ph.D
+        <input type="checkbox">Data Mining
+        <input type="checkbox">Quant
+        <br><br>
+
+        <label for="otherd">Other Designations:</label>
+        <input type="text" id="otherd" name="otherd"><br>
+
+        <input type="submit" value="Submit">
+    </form>
+    
+</body>
+</html>
+<hr>
